@@ -18,7 +18,7 @@ minjun@systems:~$ cat engineering.conf
 
 I build and debug low-level software for embedded systems, bridging hardware behavior, real-time execution, and reproducible validation.
 
-[LinkedIn](https://www.linkedin.com/in/minjun-jung-21339b233) · [GitHub](https://github.com/BanApp)
+[Engineering Blog](https://banapp.github.io/) · [LinkedIn](https://www.linkedin.com/in/minjun-jung-21339b233) · [GitHub](https://github.com/BanApp)
 
 ---
 
