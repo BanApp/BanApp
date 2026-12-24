@@ -31,15 +31,7 @@ I build and debug low-level software for embedded systems, bridging hardware beh
 
 ## System stack
 
-```mermaid
-flowchart TB
-    A["Diagnostics and application software"] --- B["Real-time execution / RTOS / QNX"]
-    B --- C["Multicore scheduling / IPC / device drivers"]
-    C --- D["ARM / MCU / SoC / peripherals"]
-    V["Validation and debug"] -. "test and trace" .-> A
-    V -.-> C
-    V -.-> D
-```
+<img src="assets/system-stack.svg" alt="Embedded systems stack: diagnostics, RTOS and QNX runtime, multicore software and drivers, ARM/MCU/SoC hardware; validation and debugging span all layers." width="760">
 
 The diagram illustrates my engineering focus across the hardware/software boundary, rather than a specific product architecture.
 
