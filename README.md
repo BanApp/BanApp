@@ -48,10 +48,9 @@ Developed Python-based validation tools and integrated regression workflows with
 
 | Project | Focus |
 | :--- | :--- |
-| [OSNW Server Programming](https://github.com/BanApp/OSNW_Server_Programming) | Network socket programming in C |
 | [BeMyPlant — Arduino](https://github.com/BanApp/BeMyPlant_Arduino) | Embedded device programming in C++ |
-| [ROS Robotics](https://github.com/BanApp/ROS_Robotics) | Robotics and ROS fundamentals |
-| [ARGOS](https://github.com/BanApp/ARGOS) | Network anomaly detection |
+| [ARGOS](https://github.com/BanApp/ARGOS) | Kubernetes network telemetry and anomaly detection |
+| [Comic Translation Studio](https://github.com/BanApp/ComicTranslator) | Local-first OCR, computer vision, and automated quality checks |
 
 ## Awards
 
