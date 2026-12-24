@@ -12,7 +12,7 @@ I work at the intersection of hardware and software, with experience in multicor
 
 | Organization | Role | Period |
 | :--- | :--- | :--- |
-| **Tesla** | SI HW Engineer · Silicon Validation (Incoming) | Jan 2027 |
+| **Tesla** | SI HW Engineer · Silicon Validation | Jan 2027 |
 | **HL Klemove** | Platform Software Engineer | Feb 2024 – Dec 2026 |
 
 ## Engineering focus
