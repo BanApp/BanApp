@@ -2,7 +2,21 @@
 
 **Embedded Systems & Silicon Validation Engineer**
 
-I work at the intersection of hardware and software, with experience in multicore real-time systems, low-level platform software, embedded debugging, and automated validation. My focus is on building reliable software and understanding system behavior from the silicon level upward.
+*From register-level behavior to system-level reliability.*
+
+`C/C++` · `ARM` · `RTOS` · `SoC` · `Hardware / Software Debugging`
+
+```text
+minjun@systems:~$ cat engineering.conf
+[architecture]  ARM · multicore
+[runtime]       RTOS · QNX · Classic AUTOSAR
+[low_level]     device drivers · PMIC · watchdog · I2C
+[concurrency]   scheduling · shared memory · cache coherency
+[connectivity]  CAN FD · Ethernet · UDS · DoIP
+[debugging]     TRACE32 · CANoe · Python · Jenkins
+```
+
+I build and debug low-level software for embedded systems, bridging hardware behavior, real-time execution, and reproducible validation.
 
 [LinkedIn](https://www.linkedin.com/in/minjun-jung-21339b233) · [GitHub](https://github.com/BanApp)
 
@@ -15,36 +29,40 @@ I work at the intersection of hardware and software, with experience in multicor
 | **Tesla** | SI HW Engineer · Silicon Validation | Jan 2027 |
 | **HL Klemove** | Platform Software Engineer | Feb 2024 – Dec 2026 |
 
-## Engineering focus
+## System stack
 
-| Area | Experience |
-| :--- | :--- |
-| **Embedded & system software** | C, C++, RTOS, Classic AUTOSAR, QNX, ARM-based systems |
-| **Hardware–software integration** | Device drivers, PMIC, watchdogs, reset and boot sequences, I2C |
-| **Multicore systems** | Real-time scheduling, shared-memory IPC, cache coherency, synchronization |
-| **Diagnostics & connectivity** | UDS, DoIP, CAN/CAN FD, automotive Ethernet |
-| **Validation & automation** | Python, Jenkins, regression testing, TRACE32, CANoe |
+```mermaid
+flowchart TB
+    A["Diagnostics and application software"] --- B["Real-time execution / RTOS / QNX"]
+    B --- C["Multicore scheduling / IPC / device drivers"]
+    C --- D["ARM / MCU / SoC / peripherals"]
+    V["Validation and debug"] -. "test and trace" .-> A
+    V -.-> C
+    V -.-> D
+```
 
-## Selected engineering work
+The diagram illustrates my engineering focus across the hardware/software boundary, rather than a specific product architecture.
 
-### Multicore real-time platform software
+## Engineering notes
+
+### `01` Multicore real-time platform software
 Designed and debugged software for multicore embedded systems, addressing task scheduling, execution-time constraints, synchronization, and cross-core communication. Investigated system-level timing failures and improved the reliability of real-time execution.
 
-### Hardware control and safety mechanisms
+### `02` Hardware control and safety mechanisms
 Developed and debugged low-level software for power-management devices, external watchdogs, reset sequences, and I2C communication. Investigated startup and recovery failures across hardware and software boundaries.
 
-### Shared-memory communication and system debugging
+### `03` Shared-memory communication and system debugging
 Implemented and investigated interprocessor communication, data integrity checks, timeout handling, and cache coherency. Used hardware-assisted debugging to identify failures in multicore systems and isolate their root causes.
 
-### Diagnostic and network software
+### `04` Diagnostic and network software
 Developed and integrated diagnostic communication software for embedded platforms, including UDS and DoIP functionality, transport interfaces, and bootloader integration. Participated in system-level integration and production issue resolution.
 
-### Automated platform validation
+### `05` Automated platform validation
 Developed Python-based validation tools and integrated regression workflows with Jenkins to reduce repetitive testing and strengthen coverage. Worked on test design, automated execution, failure analysis, and reproducibility.
 
 > Professional work is summarized at a high level. Proprietary source code, internal specifications, and confidential project artifacts are not published.
 
-## Selected public projects
+## Public projects / labs
 
 | Project | Focus |
 | :--- | :--- |
@@ -52,7 +70,7 @@ Developed Python-based validation tools and integrated regression workflows with
 | [ARGOS](https://github.com/BanApp/ARGOS) | Kubernetes network telemetry and anomaly detection |
 | [Comic Translation Studio](https://github.com/BanApp/ComicTranslator) | Local-first OCR, computer vision, and automated quality checks |
 
-## Awards
+## Awards & recognition
 
 - **1st Place** — Smart Building Big Data Analysis Competition, 2023 ([project](https://github.com/BanApp/SmartBuilding-BigData-Competition))
 - **2nd Place** — SKT × Hana Financial Group TECH4GOOD Hackathon, 2023
