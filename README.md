@@ -26,7 +26,7 @@ I build and debug low-level software for embedded systems, bridging hardware beh
 
 | Organization | Role | Period |
 | :--- | :--- | :--- |
-| **Tesla** | SI HW Engineer · Silicon Validation | Jan 2027 |
+| **** | SI HW Engineer · Silicon Validation | Jan 2027 |
 | **HL Klemove** | Platform Software Engineer | Feb 2024 – Dec 2026 |
 
 ## System stack
